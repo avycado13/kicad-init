@@ -10,7 +10,7 @@ import (
 
 type JournalMetadata struct {
 	Title       string    `yaml:"title"`
-	Github      string    `yaml:"github"`
+	Github      string    `yaml:"github_repo"`
 	Description string    `yaml:"description"`
 	CreatedAt   time.Time `yaml:"created_at"`
 }

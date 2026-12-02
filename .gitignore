@@ -37,3 +37,6 @@ go.work.sum
 test
 # Added by goreleaser init:
 dist/
+
+.DS_Store
+*/.DS_Store
