@@ -125,7 +125,7 @@ func (m model) runAction(index int) error {
 	case 4:
 		return kicad.CreateKiCadProject(m.mgr)
 	case 5:
-		return actions.CreateGithubRepo(m.config.GitHub)
+		return actions.CreateGithubRepo(m.config.GitHub, m.mgr)
 	default:
 		return fmt.Errorf("unknown action: %d", index)
 	}
